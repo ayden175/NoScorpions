@@ -19,7 +19,7 @@ public partial class Plugin : BaseUnityPlugin
         Log = Logger;
         Log.LogInfo($"Plugin {Name} is loaded!");
 
-        _harmony.PatchAll(typeof(PropSpawnerPatch));
-        Log.LogInfo("Harmony patch PropSpawnerPatch applied.");
+        _harmony.PatchAll(typeof(SingleItemSpawnerPatch));
+        Log.LogInfo("Harmony patch SingleItemSpawnerPatch applied.");
     }
 }
